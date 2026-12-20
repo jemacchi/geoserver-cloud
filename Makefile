@@ -233,3 +233,7 @@ clean-acceptance-tests-pgconfig: ## Tear down the pgconfig acceptance compositio
 # Prevent make from treating service names as targets when using $(MAKECMDGOALS) in build-image-geoserver
 %:
 	@:
+
+# Local Parquetry development environment. Kept in a separate include so the
+# deployment recipe, catalog overlay and operational notes live together.
+include compose/parquetry/parquetry.mk

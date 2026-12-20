@@ -1,0 +1,5 @@
+services:
+  wfs:
+    environment:
+      LOGGING_LEVEL_IO_TILEVERSE_PARQUETRY: DEBUG
+      LOGGING_LEVEL_IO_TILEVERSE: DEBUG
