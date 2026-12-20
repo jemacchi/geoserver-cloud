@@ -4,6 +4,13 @@ This directory is the durable development profile for running GeoServer Cloud
 against a locally built Parquetry checkout. It replaces the former `/tmp`
 compose overrides and data-directory snapshots.
 
+## Final project status
+
+Parquetry V6.4 is accepted with documented limitations and the current development scope is closed. See
+[`FINAL_ENGINEERING_STATUS.md`](FINAL_ENGINEERING_STATUS.md) for the validated revisions, regression and performance
+results, integration evidence, known limitations, deferred A3 work and the independent OpenPlanetData Phase II
+initiative.
+
 ## Repositories and branch
 
 - GeoServer Cloud: `/home/jmacchi/dev/geoserver/geoserver-cloud`
